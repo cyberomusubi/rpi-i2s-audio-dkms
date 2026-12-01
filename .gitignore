@@ -1,0 +1,11 @@
+*.o
+*.ko
+*.ko.xz
+*.mod
+*.mod.c
+.*.cmd
+.*.d
+Module.symvers
+modules.order
+.tmp_versions/
+*.tar.gz
